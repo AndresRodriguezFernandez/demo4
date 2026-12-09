@@ -23,7 +23,5 @@ public class Libro {
     @JoinColumn(name = "autor_id")
     private Autor autor;
 
-    @ManyToOne
-    @JoinColumn(name = "editorial_id")
-    private Editorial editorial;
+
 }
