@@ -10,7 +10,8 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Autor {
+public class
+Autor {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
